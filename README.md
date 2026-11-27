@@ -8,7 +8,7 @@ Inkling is a handwriting notebook with an AI tutor. You write your working by ha
 - **Landing page / press kit:** https://supergithubduo.github.io/inkling/
 - **Free beta, no account needed.** Runs in Safari and Chrome.
 
-![Inkling marking a handwritten maths mistake](https://files.catbox.moe/cu4dub.webp)
+![Inkling marking a handwritten maths mistake](https://supergithubduo.github.io/inkling/assets/step-mark.webp)
 
 ## What makes it different
 

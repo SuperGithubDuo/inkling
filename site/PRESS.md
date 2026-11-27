@@ -49,15 +49,15 @@ Notes stay on your device, sync is optional, and nothing is sent to an AI until 
 
 | Asset | File | Size |
 |---|---|---|
-| Demo video | https://files.catbox.moe/44r7m8.mp4 | 1080×1920, 16s, H.264 |
-| Demo GIF | https://files.catbox.moe/auc49j.gif | 540×960, 12fps |
-| Poster frame | https://files.catbox.moe/t1ibhk.png | 1080×1920 |
-| Square post | https://files.catbox.moe/cx7k5t.png | 1080×1080 |
-| Story cover | https://files.catbox.moe/ujo6kh.png | 1080×1920 |
-| Wide banner | https://files.catbox.moe/6g8eq0.png | 1600×900 |
-| Link preview | https://files.catbox.moe/hufnnr.png | 1200×630 |
-| Campus flyer | https://files.catbox.moe/w88pso.pdf | A4, QR + tear-off tabs |
-| QR sticker | https://files.catbox.moe/6edzba.png | 900×900 |
+| Demo video | https://supergithubduo.github.io/inkling/assets/demo.mp4 | 1080×1920, 16s, H.264 |
+| Demo GIF | https://supergithubduo.github.io/inkling/assets/demo.gif | 540×960, 12fps |
+| Poster frame | https://supergithubduo.github.io/inkling/assets/poster.png | 1080×1920 |
+| Square post | https://supergithubduo.github.io/inkling/assets/square.png | 1080×1080 |
+| Story cover | https://supergithubduo.github.io/inkling/assets/story.png | 1080×1920 |
+| Wide banner | https://supergithubduo.github.io/inkling/assets/wide.png | 1600×900 |
+| Link preview | https://supergithubduo.github.io/inkling/assets/og.png | 1200×630 |
+| Campus flyer | https://supergithubduo.github.io/inkling/assets/flyer-a4.pdf | A4, QR + tear-off tabs |
+| QR sticker | https://supergithubduo.github.io/inkling/assets/sticker.png | 900×900 |
 
 The demo shows a real handwritten quadratic: the student factorises correctly but writes the roots as positive numbers. Inkling circles the sign error, writes the corrected roots, and adds a note. All marks are previewed in the tutor panel before being added.
 
